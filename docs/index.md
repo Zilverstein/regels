@@ -1,7 +1,7 @@
 # 🏰 Reglement Zilverstein RP
 
 <figure markdown>
-  <figcaption>Laatste update: 25-12-2026</figcaption>
+  <figcaption>Laatste update: 26-12-2026</figcaption>
 </figure>
 
 !!! abstract annotate "Voorwoord"
