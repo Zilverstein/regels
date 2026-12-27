@@ -16,7 +16,33 @@ theme:
       primary: teal
 
 nav:
-  - Server-Regels: index.md
+  - Home: index.md
+
+  - Schoolreglement:
+      - Overzicht: reglement/index.md
+
+      - Algemeen:
+          - Schoolhiërarchie: reglement/algemeen/schoolhierarchie.md
+          - Gedragsregels: reglement/algemeen/gedragsregels.md
+
+      - Roleplay:
+          - Roleplayregels: reglement/roleplay/roleplayregels.md
+
+      - Onderwijs:
+          - Schoolregels: reglement/onderwijs/schoolregels.md
+          - Huispunten: reglement/onderwijs/huispunten.md
+
+      - School:
+          - Schoolterrein: reglement/school/schoolterrein.md
+
+      - Handhaving:
+          - Discipline en straffen: reglement/handhaving/discipline.md
+          - Klachten en geschillen: reglement/handhaving/klachten-en-geschillen.md
+
+      - Gemeenschap:
+          - Discordregels: reglement/gemeenschap/discordregels.md
+
+      - Slotbepalingen: reglement/slotbepalingen.md
 
 copyright: Copyright &copy; 2026 Zilverstein
 
