@@ -28,11 +28,6 @@ Ontdek hoe het onderwijs binnen Zilverstein is georganiseerd, welke lessen worde
 
 - [Bekijk de onderwijsinformatie](onderwijs/index.md)
 
-### 🪄 Roleplay
-
-Maak kennis met de afspraken, mogelijkheden en richtlijnen rondom Roleplay binnen onze gemeenschap.
-
-- [Bekijk de Roleplayinformatie](roleplay/index.md)
 
 ### 🛡️ Personeel
 
