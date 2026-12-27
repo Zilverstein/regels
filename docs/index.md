@@ -1,12 +1,8 @@
 # 🏰 Welkom bij Zilverstein RP
 
-<<<<<<< HEAD
 <figure markdown>
-  <figcaption>Laatste update: 26-12-2026</figcaption>
+  <figcaption>Laatste update: 27-12-2026</figcaption>
 </figure>
-=======
-Welkom op de officiële documentatiewebsite van **Zilverstein RP**!
->>>>>>> 3bc12689 (Seperated catagories)
 
 Zilverstein is een magische Roleplaygemeenschap waarin onderwijs, vriendschap, samenwerking en avontuur centraal staan.
 
